@@ -1,0 +1,21 @@
+# Cadastro na plataforma RbLab. Ligações e tags aparecem em https://lab.rodolfodebonis.com.br
+version: 1
+system:
+  name: trophy-hunter
+  title: Trophy Hunter
+  description: Troféus da Steam e da PSN.
+components:
+  - name: trophy-hunter-web
+    title: Trophy Hunter Web
+    description: App web instalável.
+    type: website
+    role: site
+    namespace: trophy-hunter-web
+    tags: [typescript, react, vite, tailwind]
+    uses: [trophy-hunter-api, keycloak]
+    accounts:
+      - Trophy Hunter
+      - "Login com Google: Trophy Hunter"
+    links:
+      - title: App
+        url: https://trophy.rodolfodebonis.com.br
